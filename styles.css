@@ -1,0 +1,38 @@
+/* ===== CSS ===== */
+:root{--bg:#fff6f8;--card:#fff;--ink:#3d1630;--berry:#b3245f;--icing:#f7a8c4;--butter:#ffd766;--on:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#22101c;--card:#341a2c;--ink:#ffe9f1;--berry:#ff82b0;--on:#22101c}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.2}
+header,section,footer{padding:3rem max(1.25rem,calc((100% - 960px)/2))}
+header{padding-block:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+nav a{color:var(--ink);margin-left:1rem;text-decoration:none}
+nav a:first-child{margin:0}
+.logo{font:1.4rem 'Young Serif',serif}
+.hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:center}
+.hero>div{flex:1 1 300px}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);margin-bottom:1rem}
+h2{font-size:2rem;margin-bottom:1.25rem}
+button,.btn{font:700 1rem 'Nunito Sans',sans-serif;background:var(--berry);color:var(--on);border:0;border-radius:2rem;padding:.7rem 1.4rem;cursor:pointer;text-decoration:none;display:inline-block;margin-top:1rem}
+:focus-visible{outline:3px solid var(--butter);outline-offset:2px}
+
+/* Cake drawn with CSS */
+.cake{display:flex;flex-direction:column;align-items:center}
+.candle{width:10px;height:45px;background:var(--butter);border-radius:4px;position:relative}
+.candle::before{content:"";position:absolute;top:-18px;left:-3px;width:16px;height:18px;background:orange;border-radius:50% 50% 50% 50%/65% 65% 35% 35%}
+.tier{height:75px;background:linear-gradient(var(--icing) 35%,#8a4b32 35% 65%,#f3c58b 65%);border-radius:14px 14px 4px 4px}
+.t1{width:150px}.t2{width:230px}
+.plate{width:280px;height:14px;background:var(--ink);border-radius:50%}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.item{background:var(--card);padding:1.25rem;border-radius:1rem;border-top:10px solid var(--icing)}
+.item strong{display:block;font-size:1.2rem}
+
+form,#cart{background:var(--card);padding:1.5rem;border-radius:1rem;max-width:560px}
+#cart{margin-bottom:1rem;list-style-position:inside}
+#cart button{margin:0 0 0 .5rem;padding:.1rem .7rem}
+label{display:block;margin-top:.75rem;font-weight:700}
+input,textarea{width:100%;padding:.65rem;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--icing);border-radius:.6rem}
+#msg{margin-top:.75rem;font-weight:700}
+footer{background:#3d1630;color:#fff;text-align:center}

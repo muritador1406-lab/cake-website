@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">    
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweet Crumb Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <span class="logo">Sweet Crumb Bakery</span>
+  <nav><a href="#menu">Cakes</a><a href="#about">About</a><a href="#order">Order</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Cakes baked fresh for your happy days</h1>
+    <p>Birthdays, weddings, naming ceremonies and every sweet moment in between.</p>
+    <a class="btn" href="#menu">Choose a cake</a>
+  </div>
+  <div class="cake" role="img" aria-label="A two-tier cake with one candle">
+    <div class="candle"></div><div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>Our cakes</h2>
+  <div class="grid" id="products"></div>
+</section>
+
+<section id="about">
+  <h2>About us</h2>
+  <p>We are a small home bakery. Every cake is mixed, baked and decorated by hand after you order it. Please order at least 2 days ahead.</p>
+</section>
+
+<section id="order">
+  <h2>Your order</h2>
+  <ul id="cart"></ul>
+  <form id="form">
+    <label for="name">Your name</label><input id="name" required>
+    <label for="date">Date needed</label><input id="date" type="date" required>
+    <label for="address">Delivery address</label><input id="address" required>
+    <label for="note">Message on the cake (optional)</label><textarea id="note" rows="3"></textarea>
+    <button type="submit">Send order on WhatsApp</button>
+    <p id="msg" role="status"></p>
+  </form>
+</section>
+
+<footer>
+  <p>Sweet Crumb Bakery<br>Phone: 0800 000 0000. Open Monday to Saturday, 9am to 6pm.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
